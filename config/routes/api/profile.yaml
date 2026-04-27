@@ -1,0 +1,9 @@
+api_profile_show:
+    path: /api/profile
+    controller: App\Controller\Api\ProfileController::show
+    methods: [ GET ]
+
+api_profile_save:
+    path: /api/profile
+    controller: App\Controller\Api\ProfileController::save
+    methods: [ POST ]

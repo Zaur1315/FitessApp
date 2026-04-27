@@ -1,0 +1,13 @@
+api_auth_register:
+    path: /api/auth/register
+    controller: App\Controller\Api\AuthController::register
+    methods: [ POST ]
+
+api_auth_login:
+    path: /api/auth/login
+    methods: [ POST ]
+
+api_me:
+    path: /api/me
+    controller: App\Controller\Api\MeController
+    methods: [ GET ]

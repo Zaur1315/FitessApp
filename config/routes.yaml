@@ -6,6 +6,9 @@
 
 # To list all registered routes, run the following command:
 #   bin/console debug:router
+api_routes:
+    resource: routes/api/*.yaml
+    type: yaml
 
 controllers:
     resource: routing.controllers
